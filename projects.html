@@ -110,6 +110,20 @@
               </span>
             </div>
           </a>
+          <a class="proj-card" href="#project-bottlebase">
+            <div class="pc-media pc-grad-2">
+              <img class="pc-cover-img" src="assets/projects/bottlemate-base/eval-kit.jpg" alt="The BottleMate smart base with its box, manual and warranty card" loading="lazy">
+            </div>
+            <div class="pc-body">
+              <p class="pc-kicker">Electronic Product Design &middot; Group 05</p>
+              <h3 class="pc-title">BottleMate &mdash; Smart Hydration Base</h3>
+              <p class="pc-desc">A smart base that sits under any bottle, counts every sip by weight and reminds you only when you are actually behind &mdash; with its own Android app, packaging and printed manual.</p>
+              <span class="pc-foot">Firmware, app, assembly &amp; print design</span>
+              <span class="pc-more">Read more
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </div>
+          </a>
           <a class="proj-card" href="#project-flyme">
             <div class="pc-media pc-grad-1">
               <img class="pc-cover-img" src="assets/projects/flyme/plane-1.jpg" alt="FlyMe autonomous RC plane" loading="lazy">
@@ -158,7 +172,7 @@
             </div>
             <div class="pc-body">
               <p class="pc-kicker">3rd-Year Embedded Systems</p>
-              <h3 class="pc-title">Bottle Mate</h3>
+              <h3 class="pc-title">Bottle Mate v1</h3>
               <p class="pc-desc">A smart hydration-reminder device built from scratch on a custom ATmega328P circuit, programmed entirely in Assembly.</p>
               <span class="pc-foot">Hardware design lead</span>
               <span class="pc-more">Read more
@@ -678,6 +692,609 @@
             </figure>
           </div>
           <p class="gallery-hint">Click any photo to view it full size.</p>
+        </article>
+        <article class="project-feature reveal" id="project-bottlebase" style="margin-top: 26px;">
+          <a class="award-link" href="https://bottlemate.github.io" target="_blank" rel="noopener">
+            <span><strong>Live product website</strong> &mdash; bottlemate.github.io &middot; app download, manuals and an interactive 3D base</span>
+            <span class="award-go">Visit site &rarr;</span>
+          </a>
+          <div class="badges">
+            <span class="badge-accent">Product Design Project</span>
+            <span class="badge-soft">ESP32-C3 &middot; Android &middot; Cloud</span>
+            <span class="badge-soft">Group 05 &middot; 3 members</span>
+          </div>
+          <h2>BottleMate &mdash; Smart Hydration Base &amp; Android App</h2>
+          <p class="project-meta">My role: Firmware &amp; Android app, hardware assembly &amp; soldering, box, manual &amp; warranty card design &middot; With Sithum Vithana &amp; Shanan Adams &middot; Electronic Product Design and Manufacture &middot; October&ndash;November 2026</p>
+          <p class="lead-desc"><strong>Every sip, counted.</strong> A small round base that goes under <em>any</em> bottle, flask or mug, weighs it to see every sip, and reminds you to drink only when you have actually fallen behind &mdash; taken all the way from an Arduino prototype to a boxed product with its own app, manual, warranty card and website.</p>
+          <div class="details-collapse">
+          <p class="body">
+            BottleMate began as our embedded-systems project &mdash; the first version,
+            <a href="#project-bottlemate">Bottle Mate v1</a>, appears further down this page. For the
+            <strong>Electronic Product Design and Manufacture</strong> course the same three of us took the idea
+            and asked a harder question: what would it take to make this something a person could actually
+            buy? The answer was eight weeks of work across hardware, firmware, a phone app, a cloud backend,
+            packaging and print &mdash; and a working, boxed product on the table on evaluation day.
+          </p>
+
+          <h3 class="section-subhead">The Problem</h3>
+          <p class="body">
+            When people are focused &mdash; coding, studying, working at a desk &mdash; they ignore thirst,
+            and mild dehydration quietly costs them concentration. The two fixes people reach for both fall
+            short. <strong>Reminder apps</strong> run on fixed timers: they cannot tell whether you drank, so
+            they nag at the wrong moments until people learn to ignore them (&ldquo;alert fatigue&rdquo;).
+            <strong>Smart bottles</strong> do measure intake, but they are expensive, lock you into one
+            bottle, are awkward to clean, and are often abandoned within weeks.
+          </p>
+
+          <h3 class="section-subhead">Our Idea</h3>
+          <p class="body">
+            <strong>Separate the electronics from the bottle.</strong> BottleMate is a puck that lives on the
+            desk. Because it weighs whatever stands on it, it knows when you drink and how much &mdash; so it
+            can stay quiet while you are on track and speak up only when you are genuinely behind. It works
+            with the bottle you already own, there is nothing to wash, and it costs far less than a smart bottle.
+          </p>
+
+          <h3 class="section-subhead">Who Built What</h3>
+          <div class="role-grid">
+            <div class="role-card is-me">
+              <span class="role-name">Olitha Induvara <em>me</em></span>
+              <span class="role-duty">Firmware, Android app, assembly &amp; print design</span>
+              <p>Wrote the base firmware through four versions and built the companion Android app. Soldered and assembled the units and brought each one up with test firmware. Designed the box, the A3 manual, the pocket guide and the warranty card &mdash; and worked alongside Sithum on the hardware design.</p>
+            </div>
+            <div class="role-card">
+              <span class="role-name">Sithum Vithana</span>
+              <span class="role-duty">Hardware &amp; product design</span>
+              <p>Led the hardware design: the circuit and PCB layout, manufacturing the boards in-house, the Fusion&nbsp;360 enclosure and its 3D printing, and the wider product design.</p>
+            </div>
+            <div class="role-card">
+              <span class="role-name">Shanan Adams</span>
+              <span class="role-duty">Team member</span>
+              <p>Group 05 team member.</p>
+            </div>
+          </div>
+
+          <h3 class="section-subhead">Key Features</h3>
+          <div class="features-grid">
+            <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Counts every sip by weight, from about 25&nbsp;ml</div>
+            <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Tells sips apart from refills, bumps and a resting hand</div>
+            <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Adaptive reminders instead of a fixed timer</div>
+            <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Research-based personal daily goal (Science, 2022)</div>
+            <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Runs fully on its own from one rotary knob</div>
+            <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>128&times;64 OLED and a 12-LED colour-coded light ring</div>
+            <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Android app with Bluetooth LE, 3D body view and insights</div>
+            <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Wi-Fi cloud backup when no phone is nearby</div>
+            <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Boxed with manual, pocket guide and warranty card</div>
+          </div>
+          <div class="tags">
+            <span class="tag">ESP32-C3</span>
+            <span class="tag">C++ / PlatformIO</span>
+            <span class="tag">Bluetooth LE</span>
+            <span class="tag">Wi-Fi</span>
+            <span class="tag">Load Cell + 24-bit ADC</span>
+            <span class="tag">OLED</span>
+            <span class="tag">WS2812B</span>
+            <span class="tag">React</span>
+            <span class="tag">Capacitor</span>
+            <span class="tag">Android</span>
+            <span class="tag">three.js</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">KiCad</span>
+            <span class="tag">Fusion 360</span>
+            <span class="tag">Soldering</span>
+            <span class="tag">Print Design</span>
+          </div>
+          </div>
+          <button class="read-more-btn" type="button" aria-expanded="false">
+            <span class="rm-text">Read more</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+
+          <h3 class="section-subhead">Evaluation Day</h3>
+          <p class="body">
+            On <strong>26 November 2026</strong> BottleMate was presented for evaluation exactly as a customer
+            would meet it: the base working live with a bottle on it, in its printed box, with the manual,
+            pocket guide and warranty card beside it, the app on a phone and a reminder arriving on a
+            smartwatch. The film below is cut from our own clips of the day, set to music.
+          </p>
+          <figure class="feature-video">
+            <video controls playsinline preload="none" poster="assets/projects/bottlemate-base/evaluation-day-poster.jpg">
+              <source src="assets/projects/bottlemate-base/evaluation-day.mp4" type="video/mp4">
+            </video>
+            <figcaption>Evaluation day, 26 November 2026 &mdash; the base, the box and the team</figcaption>
+          </figure>
+          <div class="gallery">
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/eval-kit.jpg" alt="The complete product — base, box, A3 manual, pocket guide and warranty card" loading="lazy">
+              <figcaption class="g-cap">The complete product &mdash; base, box, A3 manual, pocket guide and warranty card</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/eval-bottle.jpg" alt="Live on the demo table with a bottle on the base" loading="lazy">
+              <figcaption class="g-cap">Live on the demo table with a bottle on the base</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/eval-base.jpg" alt="The finished base: knob, OLED and light ring" loading="lazy">
+              <figcaption class="g-cap">The finished base: knob, OLED and light ring</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/eval-watch.jpg" alt="&ldquo;Time for a sip&rdquo; — the reminder arriving on a smartwatch" loading="lazy">
+              <figcaption class="g-cap">&ldquo;Time for a sip&rdquo; &mdash; the reminder arriving on a smartwatch</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/eval-on-box.jpg" alt="The base on its box, with the app and website behind" loading="lazy">
+              <figcaption class="g-cap">The base on its box, with the app and website behind</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/eval-table.jpg" alt="Our evaluation table" loading="lazy">
+              <figcaption class="g-cap">Our evaluation table</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/eval-team.jpg" alt="Group 05 — Shanan, Sithum and me" loading="lazy">
+              <figcaption class="g-cap">Group 05 &mdash; Shanan, Sithum and me</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/eval-team-dept.jpg" alt="At the Department of Electrical & Electronic Engineering" loading="lazy">
+              <figcaption class="g-cap">At the Department of Electrical &amp; Electronic Engineering</figcaption>
+            </figure>
+          </div>
+
+          <h3 class="section-subhead">Why BottleMate Exists</h3>
+          <p class="body">
+            The product had to be built on evidence, not on &ldquo;drink eight glasses a day&rdquo;. Water
+            regulates body temperature, cushions joints and carries away waste, and how much a person needs
+            varies with age, body size, activity and the weather. BottleMate&rsquo;s daily goal therefore uses
+            the <strong>water-turnover model from Yamada et al., <em>Science</em> (2022)</strong> &mdash; a study
+            that measured <strong>5,604 people across 23 countries</strong> &mdash; and feeds it the user&rsquo;s
+            weight, sex, age and activity together with the <strong>live temperature and humidity</strong> of
+            their room. Water from food is subtracted and safety limits are applied. The same calculation runs
+            on the base and in the app, so both always show the same goal.
+          </p>
+          <p class="body">
+            The examples make the point: a lightly active 24-year-old at 26&nbsp;&deg;C needs about
+            <strong>2,750&nbsp;ml</strong>, a sedentary 30-year-old at 22&nbsp;&deg;C about
+            <strong>2,000&nbsp;ml</strong>, and a 21-year-old athlete at 30&nbsp;&deg;C about
+            <strong>4,050&nbsp;ml</strong>. One fixed number cannot be right for all three. BottleMate is
+            presented as a wellness aid, not a medical device &mdash; anyone on a fluid restriction is told to
+            follow their doctor&rsquo;s advice.
+          </p>
+          <div class="gallery wide">
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/web-why.jpg" alt="&ldquo;Water runs your whole day&rdquo; — why hydration matters" loading="lazy">
+              <figcaption class="g-cap">&ldquo;Water runs your whole day&rdquo; &mdash; why hydration matters</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/web-science.jpg" alt="The science: a goal shaped by Yamada et al., Science (2022) — 5,604 people, 23 countries" loading="lazy">
+              <figcaption class="g-cap">The science: a goal shaped by Yamada et al., Science (2022) &mdash; 5,604 people, 23 countries</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/web-how.jpg" alt="Good habits, less guesswork — how the base turns weight into sips" loading="lazy">
+              <figcaption class="g-cap">Good habits, less guesswork &mdash; how the base turns weight into sips</figcaption>
+            </figure>
+          </div>
+
+          <h3 class="section-subhead">The Smart Base</h3>
+          <p class="body">
+            Lift the bottle, drink, put it back &mdash; the base works out how much went, from about
+            <strong>25&nbsp;ml</strong>, and is not fooled by bumps, refills or a hand resting on the bottle.
+            Reminders adapt to how much is left for the day, how much of the day is left, the size of the last
+            drink and how warm the room is, so drinking early pushes the next reminder back. Everything &mdash;
+            calibration, goal, clock, reminders, settings &mdash; is reachable from <strong>one rotary
+            knob</strong> (turn, press, hold), so the base never needs a phone. A <strong>12-LED light
+            ring</strong> speaks in colour: aqua for water, pink for &ldquo;time to drink&rdquo;, gold for
+            &ldquo;goal reached&rdquo;, green for &ldquo;phone connected&rdquo;.
+          </p>
+          <div class="gallery wide">
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/render-hero.jpg" alt="The BottleMate base: a matte puck with a light ring, OLED and one knob" loading="lazy">
+              <figcaption class="g-cap">The BottleMate base: a matte puck with a light ring, OLED and one knob</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/render-anatomy.jpg" alt="Anatomy: platform, light ring, OLED screen and knob" loading="lazy">
+              <figcaption class="g-cap">Anatomy: platform, light ring, OLED screen and knob</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/render-exploded.jpg" alt="The layered enclosure, exploded" loading="lazy">
+              <figcaption class="g-cap">The layered enclosure, exploded</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/render-side.jpg" alt="Side profile with the light ring" loading="lazy">
+              <figcaption class="g-cap">Side profile with the light ring</figcaption>
+            </figure>
+          </div>
+          <p class="body">
+            The <strong>128&times;64 OLED</strong> interface was drawn by my firmware: an animated bottle that
+            shows the real water level, five glanceable pages and an icon-card menu. I also wrote a small
+            Python simulator that renders the screens pixel-exactly, which is where these images and the
+            screens in the manual come from.
+          </p>
+          <div class="gallery wide">
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/oled-home.jpg" alt="Home — next sip countdown and daily progress" loading="lazy">
+              <figcaption class="g-cap">Home &mdash; next sip countdown and daily progress</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/oled-sip.jpg" alt="Sip logged — +180&nbsp;ml" loading="lazy">
+              <figcaption class="g-cap">Sip logged &mdash; +180&nbsp;ml</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/oled-alert.jpg" alt="&ldquo;Drink now&rdquo; reminder" loading="lazy">
+              <figcaption class="g-cap">&ldquo;Drink now&rdquo; reminder</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/oled-refill.jpg" alt="Refill detected" loading="lazy">
+              <figcaption class="g-cap">Refill detected</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/oled-today.jpg" alt="Today — total and hourly bars" loading="lazy">
+              <figcaption class="g-cap">Today &mdash; total and hourly bars</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/oled-room.jpg" alt="Room temperature and humidity" loading="lazy">
+              <figcaption class="g-cap">Room temperature and humidity</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/oled-menu.jpg" alt="Icon-card menu, driven by one knob" loading="lazy">
+              <figcaption class="g-cap">Icon-card menu, driven by one knob</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/oled-goal.jpg" alt="Daily goal reached" loading="lazy">
+              <figcaption class="g-cap">Daily goal reached</figcaption>
+            </figure>
+            <figure class="gallery-item video-item">
+              <video preload="none" playsinline muted poster="assets/projects/bottlemate-base/base-demo-poster.jpg">
+                <source src="assets/projects/bottlemate-base/base-demo.mp4" type="video/mp4">
+              </video>
+              <span class="video-play-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+              <figcaption class="g-cap">The base working on its own, with no phone &mdash; firmware demo</figcaption>
+            </figure>
+          </div>
+
+          <h3 class="section-subhead">Hardware &mdash; Designed, Etched and Built by Hand</h3>
+          <p class="body">
+            Sithum led the hardware design &mdash; the circuit, the PCB layout and the Fusion&nbsp;360
+            enclosure &mdash; and I worked with him on it. The boards were <strong>made in-house</strong>: the
+            layout transferred to copper as toner, etched and drilled. From there the build was mine:
+            <strong>soldering</strong> the components, <strong>assembling</strong> the load cell, OLED, knob, LED
+            ring, room sensor, battery and charger into the enclosure, and <strong>bringing each unit up</strong>
+            with small test programs that check every part of a fresh board before the real firmware goes on.
+            Hand-etched boards fail in honest ways &mdash; a dry joint, a crossed wire &mdash; and those test
+            programs are how they were found and fixed.
+          </p>
+          <div class="gallery">
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/pcb-3d.jpg" alt="3D view of the custom PCB" loading="lazy">
+              <figcaption class="g-cap">3D view of the custom PCB</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/pcb-toner.jpg" alt="The layout transferred onto copper, before etching" loading="lazy">
+              <figcaption class="g-cap">The layout transferred onto copper, before etching</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/pcb-etched.jpg" alt="Etched and drilled, ready to solder" loading="lazy">
+              <figcaption class="g-cap">Etched and drilled, ready to solder</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/build-prototype.jpg" alt="The working prototype — real hardware streaming live data to the app" loading="lazy">
+              <figcaption class="g-cap">The working prototype &mdash; real hardware streaming live data to the app</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/build-sip.jpg" alt="Live sip detection on the prototype" loading="lazy">
+              <figcaption class="g-cap">Live sip detection on the prototype</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/build-render.jpg" alt="The enclosure, designed in Fusion 360 and 3D printed" loading="lazy">
+              <figcaption class="g-cap">The enclosure, designed in Fusion 360 and 3D printed</figcaption>
+            </figure>
+          </div>
+
+          <h3 class="section-subhead">Firmware &mdash; Four Generations</h3>
+          <p class="body">
+            I wrote the base firmware and took it from a breadboard to a finished product in four steps. It is
+            non-blocking and event-driven, so the screen, sensors, radio and LEDs all run smoothly together;
+            the load-cell signal is processed to separate real sips from refills, bumps and drift; and power is
+            managed with adaptive sampling, a radio that is off most of the time and a sleeping screen. The
+            Bluetooth protocol was designed together with the app side.
+          </p>
+          <div class="spec-grid">
+            <div class="spec-card">
+              <h4>v0 &middot; Arduino Uno</h4>
+              <ul>
+                <li>First working prototype</li>
+                <li>Weighing, sip and refill detection</li>
+                <li>Countdown reminder</li>
+                <li>Calibration wizard</li>
+              </ul>
+            </div>
+            <div class="spec-card">
+              <h4>v1.0 &middot; ESP32-C3</h4>
+              <ul>
+                <li>Moved to the ESP32-C3</li>
+                <li>First Bluetooth LE link to the app</li>
+                <li>Offline sip history</li>
+              </ul>
+            </div>
+            <div class="spec-card">
+              <h4>v1.5 &middot; ESP32-C3</h4>
+              <ul>
+                <li>Wi-Fi and cloud backup</li>
+                <li>Internet clock</li>
+                <li>Research-based daily goal</li>
+                <li>Adaptive reminder planner</li>
+                <li>Power saving</li>
+              </ul>
+            </div>
+            <div class="spec-card">
+              <h4>v2.x &middot; custom PCB</h4>
+              <ul>
+                <li>Rotary-knob menus &mdash; no phone needed</li>
+                <li>Room temperature &amp; humidity sensor</li>
+                <li>Battery level</li>
+                <li>New animated 128&times;64 OLED interface</li>
+                <li>12-LED light-ring effects</li>
+                <li>More stable Bluetooth</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 class="section-subhead">The Android App</h3>
+          <p class="body">
+            I designed and built the companion app in <strong>React + Vite</strong>, packaged as a native
+            Android app with <strong>Capacitor</strong>, in dark and light themes. It signs you in (or lets you
+            continue as a guest), builds your profile and daily goal, then finds the base over
+            <strong>Bluetooth LE</strong> and walks you through calibration with the live weight shown on both
+            the phone and the base. A native <strong>Android background service</strong> keeps the link alive
+            when the app is closed, so sips are still logged and reminders still arrive as notifications; history
+            the base recorded while the phone was away is synced when it reconnects. A <strong>three.js</strong>
+            body hologram fills with water as you drink, <strong>Firebase</strong> handles accounts and cloud
+            backup, and local weather feeds the goal.
+          </p>
+          <div class="gallery phones">
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/app-home.jpg" alt="Home — liquid progress ring and next-sip countdown" loading="lazy">
+              <figcaption class="g-cap">Home &mdash; liquid progress ring and next-sip countdown</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/app-home-2.jpg" alt="Live data from the base and today’s sips" loading="lazy">
+              <figcaption class="g-cap">Live data from the base and today&rsquo;s sips</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/app-body.jpg" alt="Body 3D — a hologram that fills as you drink" loading="lazy">
+              <figcaption class="g-cap">Body 3D &mdash; a hologram that fills as you drink</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/app-insights.jpg" alt="Insights — 7-day and hourly charts" loading="lazy">
+              <figcaption class="g-cap">Insights &mdash; 7-day and hourly charts</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/app-device.jpg" alt="Device — battery, alerts, Find my base" loading="lazy">
+              <figcaption class="g-cap">Device &mdash; battery, alerts, Find my base</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/app-profile.jpg" alt="Profile, goal and theme" loading="lazy">
+              <figcaption class="g-cap">Profile, goal and theme</figcaption>
+            </figure>
+          </div>
+          <p class="body">
+            The setup flow and the dark theme: sign-in, a personal goal, pairing, a three-step calibration, and
+            the reminder and Wi-Fi backup screens.
+          </p>
+          <div class="gallery phones">
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/app-auth.jpg" alt="Sign in, create an account or continue as a guest" loading="lazy">
+              <figcaption class="g-cap">Sign in, create an account or continue as a guest</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/app-goal.jpg" alt="Your daily target, worked out from your profile" loading="lazy">
+              <figcaption class="g-cap">Your daily target, worked out from your profile</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/app-pair.jpg" alt="Pairing — base found over Bluetooth" loading="lazy">
+              <figcaption class="g-cap">Pairing &mdash; base found over Bluetooth</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/app-calibrate.jpg" alt="Calibration — fill the bottle to the top" loading="lazy">
+              <figcaption class="g-cap">Calibration &mdash; fill the bottle to the top</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/app-dark-home.jpg" alt="Home in the dark theme" loading="lazy">
+              <figcaption class="g-cap">Home in the dark theme</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/app-dark-body.jpg" alt="Body view in the dark theme" loading="lazy">
+              <figcaption class="g-cap">Body view in the dark theme</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/app-alert.jpg" alt="&ldquo;Time for a sip&rdquo; reminder" loading="lazy">
+              <figcaption class="g-cap">&ldquo;Time for a sip&rdquo; reminder</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/app-wifi.jpg" alt="Wi-Fi backup — the base syncs without a phone" loading="lazy">
+              <figcaption class="g-cap">Wi-Fi backup &mdash; the base syncs without a phone</figcaption>
+            </figure>
+          </div>
+          <div class="gallery wide">
+            <figure class="gallery-item video-item">
+              <video preload="none" playsinline muted poster="assets/projects/bottlemate-base/app-demo-poster.jpg">
+                <source src="assets/projects/bottlemate-base/app-demo.mp4" type="video/mp4">
+              </video>
+              <span class="video-play-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+              <figcaption class="g-cap">App walkthrough &mdash; from install to insights</figcaption>
+            </figure>
+          </div>
+
+          <h3 class="section-subhead">Full Feature Set</h3>
+          <div class="spec-grid">
+            <div class="spec-card">
+              <h4>Base &mdash; sensing</h4>
+              <ul>
+                <li>Load cell and 24-bit ADC under the platform</li>
+                <li>Sips from about 25&nbsp;ml</li>
+                <li>Sips told apart from refills, bumps and drift</li>
+                <li>Works with any bottle, flask or mug</li>
+                <li>Room temperature and humidity sensor</li>
+              </ul>
+            </div>
+            <div class="spec-card">
+              <h4>Base &mdash; reminding</h4>
+              <ul>
+                <li>Adaptive planner, not a fixed timer</li>
+                <li>Drinking early pushes the next reminder back</li>
+                <li>Warmer room, sooner reminder</li>
+                <li>Chime and pink light, or silent</li>
+                <li>Daily goal from Yamada et al. (2022)</li>
+              </ul>
+            </div>
+            <div class="spec-card">
+              <h4>Base &mdash; standalone</h4>
+              <ul>
+                <li>One knob: turn, press, hold</li>
+                <li>Calibration, goal, clock and settings on the device</li>
+                <li>128&times;64 OLED with five pages and a menu</li>
+                <li>12-LED colour-coded light ring</li>
+                <li>Battery powered, on-device sip history</li>
+              </ul>
+            </div>
+            <div class="spec-card">
+              <h4>App &mdash; setup</h4>
+              <ul>
+                <li>Sign-in, free account or guest mode</li>
+                <li>Profile-based onboarding</li>
+                <li>Bluetooth pairing</li>
+                <li>Guided calibration with live weight</li>
+              </ul>
+            </div>
+            <div class="spec-card">
+              <h4>App &mdash; daily use</h4>
+              <ul>
+                <li>Home, Body 3D, Insights, Device and Profile tabs</li>
+                <li>Notifications with background tracking</li>
+                <li>Weather-aware goal</li>
+                <li>Light and dark themes</li>
+              </ul>
+            </div>
+            <div class="spec-card">
+              <h4>Connectivity</h4>
+              <ul>
+                <li>Bluetooth LE to the phone</li>
+                <li>History synced on reconnect</li>
+                <li>Wi-Fi cloud backup when no phone is near</li>
+                <li>Firebase accounts and sync</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 class="section-subhead">Box, Manual &amp; Warranty Card</h3>
+          <p class="body">
+            We wanted BottleMate to arrive like a real product, and the print side was mine: I designed the
+            <strong>BottleMate box</strong> (stickers that turn a plain mailer into a branded box), the
+            <strong>A3 fold-out manual</strong> and <strong>A5 pocket guide</strong>, and the <strong>12-month
+            warranty card</strong> with a registration form on the back. The set is finished with a
+            <strong>rating label</strong> for the base carrying its model, serial number, power rating and a QR
+            code to the app. Unboxing is the first thing a customer does
+            with a product, and on evaluation day it was the first thing the examiners did too.
+          </p>
+          <div class="gallery wide">
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/print-box.jpg" alt="The BottleMate box" loading="lazy">
+              <figcaption class="g-cap">The BottleMate box</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/print-box-panels.jpg" alt="Every panel of the box" loading="lazy">
+              <figcaption class="g-cap">Every panel of the box</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/print-manual.jpg" alt="A3 fold-out user manual" loading="lazy">
+              <figcaption class="g-cap">A3 fold-out user manual</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/print-pocket.jpg" alt="A5 pocket quick-start guide" loading="lazy">
+              <figcaption class="g-cap">A5 pocket quick-start guide</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/print-warranty-front.jpg" alt="Warranty card — covered for a full year" loading="lazy">
+              <figcaption class="g-cap">Warranty card &mdash; covered for a full year</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/print-warranty-back.jpg" alt="Warranty card back — registration and claims" loading="lazy">
+              <figcaption class="g-cap">Warranty card back &mdash; registration and claims</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/print-label.jpg" alt="Rating label for the base" loading="lazy">
+              <figcaption class="g-cap">Rating label for the base</figcaption>
+            </figure>
+          </div>
+
+          <h3 class="section-subhead">The Product Website</h3>
+          <p class="body">
+            BottleMate has its own site at <a href="https://bottlemate.github.io" target="_blank" rel="noopener">bottlemate.github.io</a>:
+            an interactive 3D base you can rotate and &ldquo;sip&rdquo; by scrolling, a tour of the app, a guide to
+            the light ring, the science behind the goal, downloads for the APK and the manuals, and an order section.
+          </p>
+          <div class="gallery wide">
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/web-home.jpg" alt="Home — an interactive 3D base" loading="lazy">
+              <figcaption class="g-cap">Home &mdash; an interactive 3D base</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/web-feat.jpg" alt="Features" loading="lazy">
+              <figcaption class="g-cap">Features</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/web-ring.jpg" alt="The light-ring guide" loading="lazy">
+              <figcaption class="g-cap">The light-ring guide</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/web-app.jpg" alt="The app page" loading="lazy">
+              <figcaption class="g-cap">The app page</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="assets/projects/bottlemate-base/web-paperwork.jpg" alt="Manuals and packaging" loading="lazy">
+              <figcaption class="g-cap">Manuals and packaging</figcaption>
+            </figure>
+          </div>
+
+          <h3 class="section-subhead">What I Learned</h3>
+          <div class="spec-grid">
+            <div class="spec-card">
+              <h4>Real-world sensing</h4>
+              <ul>
+                <li>Hands, bumps and sliding bottles all look like drinking</li>
+                <li>Separating them taught me filtering and state machines on a microcontroller</li>
+              </ul>
+            </div>
+            <div class="spec-card">
+              <h4>Two code bases, one answer</h4>
+              <ul>
+                <li>The goal and reminder maths runs on both the ESP32 and the phone</li>
+                <li>Checking both against the same examples kept them identical</li>
+              </ul>
+            </div>
+            <div class="spec-card">
+              <h4>Bluetooth on Android</h4>
+              <ul>
+                <li>Keeping a BLE link alive in the background</li>
+                <li>Needed a native foreground service and careful reconnect handling</li>
+              </ul>
+            </div>
+            <div class="spec-card">
+              <h4>Hardware bring-up</h4>
+              <ul>
+                <li>Hand-etched boards fail with dry joints and wiring faults</li>
+                <li>Test firmware for every part made them quick to find</li>
+              </ul>
+            </div>
+            <div class="spec-card">
+              <h4>Thinking in products</h4>
+              <ul>
+                <li>Packaging, manuals, a website and a video</li>
+                <li>Designing the whole experience, not only the circuit and the code</li>
+              </ul>
+            </div>
+          </div>
+          <p class="gallery-hint">Click any photo or video to view it full size. Source code, circuit files and the details of the detection and reminder algorithms are kept private.</p>
         </article>
         <article class="project-feature reveal" id="project-flyme" style="margin-top: 26px;">
           <div class="badges">
@@ -1507,9 +2124,9 @@
             <span class="badge-soft">Embedded Systems</span>
             <span class="badge-soft">ATmega328P &middot; Assembly</span>
           </div>
-          <h2>Bottle Mate &mdash; Smart Hydration Reminder</h2>
+          <h2>Bottle Mate v1 &mdash; Smart Hydration Reminder</h2>
           <p class="project-meta">Hardware Design Lead &middot; Custom ATmega328P circuit, programmed in Assembly &middot; University of Peradeniya</p>
-          <p class="lead-desc">A smart hydration reminder built completely from scratch around a custom ATmega328P circuit &mdash; no Arduino boards &mdash; and programmed entirely in Assembly language.</p>
+          <p class="lead-desc">A smart hydration reminder built completely from scratch around a custom ATmega328P circuit &mdash; no Arduino boards &mdash; and programmed entirely in Assembly language. It later grew into <a href="#project-bottlebase">BottleMate</a>, the full product above.</p>
           <div class="details-collapse">
           <p class="body">
             Dehydration among people working long days at a desk is an easy problem to describe and a surprisingly awkward one to solve, because a reminder that fires on a fixed timer is wrong the moment somebody actually drinks something. <strong>Bottle Mate</strong> solves it by measuring rather than guessing.

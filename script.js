@@ -39,7 +39,12 @@
     link.addEventListener('click', () => navLinks.classList.remove('open'))
   );
 
-  /* ---------------- Reveal-on-scroll animations ---------------- */
+  /* ---------------- Reveal-on-scroll animations ----------------
+     Fire as soon as an element's edge is 60px inside the viewport. A
+     ratio threshold (it used to be 8% of the element) can never be met
+     by a block taller than the screen divided by that ratio: on a phone
+     the longest projects run past 13,000px, so they stayed invisible
+     and a summary-card jump landed on an empty page. */
   const revealObserver = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
@@ -49,10 +54,31 @@
         }
       });
     },
-    { threshold: 0.08 }
+    { threshold: 0, rootMargin: '0px 0px -60px 0px' }
   );
 
   document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+  /* A jump to a section (summary card, search result, shared link) shows
+     its target straight away rather than waiting for the scroll to settle. */
+  function revealTarget(hash) {
+    if (!hash || hash.length < 2) return;
+    let target = null;
+    try { target = document.querySelector(decodeURIComponent(hash)); } catch (e) { return; }
+    if (!target) return;
+    const block = target.classList.contains('reveal') ? target : target.closest('.reveal');
+    [block, ...target.querySelectorAll('.reveal')].forEach((el) => {
+      if (!el) return;
+      el.classList.add('visible');
+      revealObserver.unobserve(el);
+    });
+  }
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (a) revealTarget(a.getAttribute('href'));
+  });
+  window.addEventListener('hashchange', () => revealTarget(location.hash));
+  revealTarget(location.hash);
 
   /* ---------------- Quick search overlay ---------------- */
   const searchOverlay = document.getElementById('searchOverlay');
@@ -71,7 +97,8 @@
     { label: 'Projects — Microcontroller-free line following robot', href: 'projects.html#project-line' },
     { label: 'Projects — RPM-to-voltage sensor (RPM meter)', href: 'projects.html#project-rpm' },
     { label: 'Projects — Rock Paper Scissors Lizard Spock game (Arduino + Python)', href: 'projects.html#project-rpsls' },
-    { label: 'Projects — Bottle Mate: smart hydration reminder (ATmega328P, Assembly)', href: 'projects.html#project-bottlemate' },
+    { label: 'Projects — BottleMate: smart hydration base, Android app, firmware & packaging (ESP32-C3)', href: 'projects.html#project-bottlebase' },
+    { label: 'Projects — Bottle Mate v1: smart hydration reminder (ATmega328P, Assembly)', href: 'projects.html#project-bottlemate' },
     { label: 'Projects — ML-based flood prediction for a tropical river basin (ongoing, FloodLink 2.0)', href: 'projects.html#project-ml' },
     { label: 'Experience — Secretary, Gauge Society; IEEE PES Web Team; clubs & societies', href: 'experience.html' },
     { label: 'Achievements — FloodLink 2nd Place, Idea to Invention 2025 (UPAA-USA)', href: 'achievements.html#ach-floodlink' },

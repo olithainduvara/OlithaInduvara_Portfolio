@@ -5189,3 +5189,41 @@ body{
   .hl-wall .g-cap{ display: none; }
   .hl-wall .hl-tile::after{ display: none; }
 }
+
+/* ============================================================
+   ✦  FEATURE VIDEO — a full-width film inside a project  ✦
+   For the one clip a project is built around (BottleMate's
+   evaluation-day film). It plays in place with its own controls
+   and sound, unlike gallery videos, which open in the viewer.
+   ============================================================ */
+.feature-video{
+  margin: 6px 0 16px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #000;
+  box-shadow: 0 24px 50px -30px rgba(0,0,0,.85);
+}
+.feature-video video{
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+.feature-video figcaption{
+  padding: 11px 16px 12px;
+  font-size: .8rem;
+  color: var(--muted);
+  background: var(--glass-bg);
+  border-top: 1px solid var(--line);
+}
+.project-feature p.body a,
+.project-feature .lead-desc a{
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+@media (max-width: 560px){
+  .feature-video{ border-radius: 12px; margin-left: -4px; margin-right: -4px; }
+}
